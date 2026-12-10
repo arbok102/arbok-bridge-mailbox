@@ -1,0 +1,12 @@
+{
+  "content": "      return this.satietyMode\n         ? ModEvents.ClientOverlayEvents.isClientSatietyRiddleSolved(index)\n         : ModEvents.ClientOverlayEvents.isClientEmberRiddleSolved(index);\n   }\n\n   public boolean isSatietyMode() {\n      return this.satietyMode;\n   }\n\n   public boolean m_7043_() {\n      return false;\n   }\n\n   private record AnswerState(String value, int selectionStart, int selectionEnd, String selectionDirection, boolean focused) {\n   }\n}",
+  "end": 516,
+  "id": "ramesses-original-ember-read-003",
+  "kind": "read_result",
+  "path": "com/eldren/wutao/ramesses_curse/EmberRiddleInputScreen.java",
+  "project": "ramesses-original",
+  "protocol": "arbok/1",
+  "sha256": "674efe66421d0b43153322f46b2ba0a9dc40a1513265b9ac21197b1171b9ac4d",
+  "start": 501,
+  "total_lines": 516
+}

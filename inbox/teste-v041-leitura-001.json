@@ -1,0 +1,9 @@
+{
+  "protocol": "arbok/1",
+  "id": "teste-v041-leitura-001",
+  "kind": "read",
+  "project": "arbok",
+  "path": "project_types.py",
+  "start": 1,
+  "end": 84
+}

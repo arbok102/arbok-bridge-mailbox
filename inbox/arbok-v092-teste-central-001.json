@@ -1,0 +1,14 @@
+{
+  "protocol": "arbok/1",
+  "id": "arbok-v092-teste-central-001",
+  "kind": "update",
+  "base_version": "0.9.1",
+  "version": "0.9.2",
+  "files": [
+    {
+      "path": "test_update_center_probe.py",
+      "sha256": null,
+      "text": "import unittest\nfrom pathlib import Path\nimport updater as u\nimport update_center091 as center\n\nclass ReleaseCenterProbe(unittest.TestCase):\n    def test_release(self):\n        self.assertGreaterEqual(u.version_tuple(u.version(Path(__file__).resolve().parent)), (0,9,2))\n    def test_no_candidates(self):\n        self.assertEqual(center.releases([], '0.9.2'), ([], []))\n"
+    }
+  ]
+}

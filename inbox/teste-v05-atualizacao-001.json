@@ -1,0 +1,14 @@
+{
+  "protocol": "arbok/1",
+  "id": "teste-v05-atualizacao-001",
+  "kind": "update",
+  "base_version": "0.5",
+  "version": "0.5.1",
+  "files": [
+    {
+      "path": "test_update_probe.py",
+      "sha256": null,
+      "text": "import unittest\nfrom pathlib import Path\nimport updater\n\nclass UpdateProbe(unittest.TestCase):\n    def test_version(self):\n        self.assertGreaterEqual(updater.version_tuple(updater.version(Path(__file__).resolve().parent)), (0, 5, 1))\n"
+    }
+  ]
+}

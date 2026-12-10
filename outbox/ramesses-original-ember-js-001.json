@@ -1,0 +1,12 @@
+{
+  "content": "function initEmberRiddlePage() {\n    var form = document.getElementById(\"answer-form\");\n    var answer = document.getElementById(\"answer\");\n    if (!form || !answer) return;\n\n    answer.addEventListener(\"keydown\", function (event) {\n        if (event.key === \"Enter\" || event.keyCode === 257) {\n            event.preventDefault();\n            form.requestSubmit();\n        }\n    });\n}\n\ndocument.addEventListener(\"DOMContentLoaded\", initEmberRiddlePage);",
+  "end": 14,
+  "id": "ramesses-original-ember-js-001",
+  "kind": "read_result",
+  "path": "assets/apricityui/apricity/screens/ember_riddle.js",
+  "project": "ramesses-original",
+  "protocol": "arbok/1",
+  "sha256": "ba4c9882afa31386266a2c8d4f23ac0782824649a0b9bc263fe37081ea090085",
+  "start": 1,
+  "total_lines": 14
+}

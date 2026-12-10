@@ -1,0 +1,12 @@
+{
+  "content": "\n    .compare-panel {\n        flex-basis: 96px;\n        height: 96px;\n        min-height: 96px;\n    }\n\n    .inscription-card { min-height: 120px; }\n    .is-alphabet-open .inscription-card { min-height: 60px; }\n    .cipher-glyph { flex-basis: 26px; width: 26px; height: 26px; }\n    .cipher-line { min-height: 26px; gap: 4px; }\n}\n\n@keyframes breathe { 0%, 100% { opacity: 0.64; } 50% { opacity: 1; } }\n@keyframes glyph-pulse { 0%, 100% { filter: brightness(0.86); } 50% { filter: brightness(1.08); } }",
+  "end": 515,
+  "id": "ramesses-original-ember-css-003",
+  "kind": "read_result",
+  "path": "assets/apricityui/apricity/screens/ember_riddle.css",
+  "project": "ramesses-original",
+  "protocol": "arbok/1",
+  "sha256": "a71b500f4d90475e7a432275bd17d82aa79c4747d243cfffaaf6b5e7d40f2bb9",
+  "start": 501,
+  "total_lines": 515
+}

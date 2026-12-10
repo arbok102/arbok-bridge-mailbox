@@ -1,0 +1,26 @@
+{
+  "files": [
+    "INICIAR.cmd",
+    "README.txt",
+    "TESTES.txt",
+    "arbok.py",
+    "bridge02.py",
+    "bridge03.py",
+    "bridge04.py",
+    "gui.py",
+    "gui03.py",
+    "gui04.py",
+    "project_types.py",
+    "test_arbok.py",
+    "test_bridge02.py",
+    "test_bridge03.py",
+    "test_bridge04.py",
+    "test_project_types.py"
+  ],
+  "id": "teste-v041-lista-001",
+  "kind": "list_result",
+  "project": "arbok",
+  "project_type": "python",
+  "protocol": "arbok/1",
+  "truncated": false
+}

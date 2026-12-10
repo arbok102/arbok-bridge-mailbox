@@ -1,0 +1,6 @@
+{
+  "id": "teste-001",
+  "kind": "pong",
+  "protocol": "arbok/1",
+  "version": "0.3"
+}

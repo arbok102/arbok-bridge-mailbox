@@ -1,0 +1,34 @@
+{
+  "approval": "local_required",
+  "arbitrary_shell": false,
+  "execution_types": [
+    "gradle",
+    "python"
+  ],
+  "id": "teste-v05-capacidades-001",
+  "kind": "capabilities_result",
+  "max_read_bytes": 48000,
+  "max_read_lines": 250,
+  "operations": [
+    "ping",
+    "capabilities",
+    "read",
+    "list",
+    "test",
+    "build",
+    "project_patch"
+  ],
+  "permissions": "per_project",
+  "project_types": [
+    "gradle",
+    "python",
+    "maven",
+    "node",
+    "rust",
+    "cpp",
+    "make",
+    "files"
+  ],
+  "protocol": "arbok/1",
+  "version": "0.4.1"
+}

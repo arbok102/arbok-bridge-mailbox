@@ -1,0 +1,14 @@
+{
+  "protocol": "arbok/1",
+  "id": "arbok-v082-validar-atualizador-001",
+  "kind": "update",
+  "base_version": "0.8.1",
+  "version": "0.8.2",
+  "files": [
+    {
+      "path": "test_remote_profile_probe.py",
+      "sha256": null,
+      "text": "import tempfile, unittest\nfrom pathlib import Path\nimport profile081 as profile\nimport updater\n\nclass RemoteProfileProbe(unittest.TestCase):\n    def test_release_and_preferences(self):\n        self.assertGreaterEqual(updater.version_tuple(updater.version(Path(__file__).resolve().parent)), (0, 8, 2))\n        with tempfile.TemporaryDirectory() as tmp:\n            profile.save(tmp, {\"repo\":\"owner/private\", \"fallback\":False, \"token\":\"fixture-only\"})\n            self.assertEqual(profile.load(tmp), {\"repo\":\"owner/private\", \"fallback\":False})\n"
+    }
+  ]
+}

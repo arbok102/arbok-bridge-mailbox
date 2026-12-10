@@ -1,0 +1,10 @@
+{
+  "exit_code": 1,
+  "id": "teste-v041-python-001",
+  "kind": "test_result",
+  "project": "arbok",
+  "protocol": "arbok/1",
+  "status": "failed",
+  "test_count": 87,
+  "test_success": false
+}

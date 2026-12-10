@@ -1,0 +1,81 @@
+{
+  "agent_reports": "local_sqlite",
+  "approval": "local_per_project_opt_in",
+  "arbitrary_shell": false,
+  "auto_operations": [
+    "build",
+    "list",
+    "project_patch",
+    "read",
+    "repair",
+    "restore",
+    "test"
+  ],
+  "autonomy_modes": [
+    "batch",
+    "trusted"
+  ],
+  "cloud_caps": {
+    "minute": 20,
+    "rolling_24h": 50
+  },
+  "cloud_free_only": true,
+  "cloud_opt_in": true,
+  "cloud_parallel": 20,
+  "delete_remote": false,
+  "execution_types": [
+    "gradle",
+    "python"
+  ],
+  "gateway_modes": [
+    "ollama_auto",
+    "ollama_fixed",
+    "litellm_local_sdk",
+    "litellm_local_router",
+    "openrouter_free",
+    "openrouter_catalog_free",
+    "team_local",
+    "team_hybrid_free"
+  ],
+  "gateway_remote_execution": false,
+  "id": "arbok-v093-validacao-001",
+  "kind": "capabilities_result",
+  "local_parallel": 1,
+  "local_timeout_seconds": {
+    "qwen3.5:4b": 180,
+    "qwen3.5:9b": 300
+  },
+  "max_read_bytes": 48000,
+  "max_read_lines": 250,
+  "operations": [
+    "ping",
+    "capabilities",
+    "read",
+    "list",
+    "test",
+    "build",
+    "project_patch",
+    "update",
+    "repair",
+    "restore"
+  ],
+  "permissions": "per_project",
+  "persistent_gateway_queue": true,
+  "project_types": [
+    "gradle",
+    "python",
+    "maven",
+    "node",
+    "rust",
+    "cpp",
+    "make",
+    "files"
+  ],
+  "protocol": "arbok/1",
+  "repair_max_attempts": 3,
+  "team_max_cloud_per_task": 2,
+  "team_synthesis": "local",
+  "update_approval": "local_required",
+  "update_rollback": true,
+  "version": "0.9.3"
+}

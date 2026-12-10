@@ -1,0 +1,17 @@
+{
+  "approval": "local_required",
+  "arbitrary_shell": false,
+  "id": "teste-v04-capacidades-001",
+  "kind": "capabilities_result",
+  "max_read_bytes": 48000,
+  "max_read_lines": 250,
+  "operations": [
+    "ping",
+    "capabilities",
+    "read",
+    "build",
+    "project_patch"
+  ],
+  "protocol": "arbok/1",
+  "version": "0.4"
+}

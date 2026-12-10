@@ -1,0 +1,9 @@
+{
+  "protocol": "arbok/1",
+  "id": "ramesses-dev6-ember-read-002",
+  "kind": "read",
+  "project": "ramesses",
+  "path": "src/main/java/com/eldren/wutao/ramesses_curse/EmberRiddleInputScreen.java",
+  "start": 251,
+  "end": 500
+}
